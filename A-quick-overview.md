@@ -16,7 +16,7 @@ Company
         * Key Results  
 
 Sample 2:  
-* Copmpany
+* Company
   * Corporate goals 
     * Teams
       * Objectives
